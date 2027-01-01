@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customer Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Login -->
+  <div id="login" class="login">
+    <form id="loginForm" class="login-card">
+      <div class="logo">💬</div>
+      <h1>Customer Management System</h1>
+      <p class="muted">WhatsApp + Email in one place</p>
+      <input id="loginPass" type="password" placeholder="Password" autocomplete="current-password" required />
+      <button class="btn primary" type="submit">Open</button>
+      <p id="loginErr" class="err"></p>
+    </form>
+  </div>
+
+  <div id="app" class="app hidden">
+    <aside class="side">
+      <div class="brand">💬 <span>Customer Management System</span></div>
+      <nav id="nav">
+        <a data-view="dashboard" class="active">📊 <span>Dashboard</span></a>
+        <a data-view="accounts">🔗 <span>Accounts</span></a>
+        <a data-view="contacts">👥 <span>Contacts</span></a>
+        <a data-view="send">🚀 <span>Send</span></a>
+        <a data-view="inbox">📥 <span>Inbox</span> <b id="unreadBadge" class="badge hidden">0</b></a>
+        <a data-view="catalog">📦 <span>Catalog</span></a>
+        <a data-view="settings">⚙️ <span>Settings</span></a>
+      </nav>
+      <div id="dryRunTag" class="dry hidden">DRY RUN – nothing is really sent</div>
+    </aside>
+    <main id="main"></main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
